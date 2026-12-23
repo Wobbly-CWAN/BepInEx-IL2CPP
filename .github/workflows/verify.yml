@@ -1,0 +1,19 @@
+name: Verify package
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Build and compare every file
+        run: ./build.sh
+      - uses: actions/upload-artifact@v7
+        if: ${{ always() }}
+        with:
+          name: actual-sha256
+          path: work/actual.sha256
+          if-no-files-found: ignore
