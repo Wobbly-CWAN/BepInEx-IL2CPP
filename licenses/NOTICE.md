@@ -6,7 +6,7 @@ The components of this package keep their own licences. The texts are in this fo
 |---|---|---|---|---|
 | BepInEx | `BepInEx/core/BepInEx.*` (dll, xml, config), `BepInEx/config/BepInEx.cfg` (its defaults, console off), `changelog.txt` | 6.0.0-be.794, commit 54792c7 | LGPL-2.1 (`BepInEx.txt`) | https://github.com/BepInEx/BepInEx |
 | UnityDoorstop | `winhttp.dll`, `doorstop_config.ini`, `.doorstop_version` | 4.6.0 | LGPL-2.1 (`UnityDoorstop.txt`) | https://github.com/NeighTools/UnityDoorstop |
-| Il2CppInterop | `BepInEx/core/Il2CppInterop.*.dll` | modified: built from https://github.com/Wobbly-CWAN/Il2CppInterop at 9c80150 (upstream 0d422e3 plus 9 commits, listed in that repo's history) | LGPL-3.0 (`Il2CppInterop.txt`, `GPL-3.0.txt`) | https://github.com/Wobbly-CWAN/Il2CppInterop |
+| Il2CppInterop | `BepInEx/core/Il2CppInterop.*.dll` | modified: built from https://github.com/Wobbly-CWAN/Il2CppInterop at 7e9918d (upstream 0d422e3 plus 10 commits, listed in that repo's history) | LGPL-3.0 (`Il2CppInterop.txt`, `GPL-3.0.txt`) | https://github.com/Wobbly-CWAN/Il2CppInterop |
 | .NET runtime | `dotnet/*` | 6.0.7 | MIT (`dotnet-runtime.txt`, `dotnet-runtime-THIRD-PARTY-NOTICES.txt`) | https://github.com/dotnet/runtime |
 | HarmonyX | `BepInEx/core/0Harmony.dll` | 2.10.2 | MIT (`HarmonyX.txt`) | https://github.com/BepInEx/HarmonyX |
 | MonoMod | `BepInEx/core/MonoMod.*.dll` | Backports 1.1.2, ILHelpers 1.1.0, RuntimeDetour and Utils 22.7.31.1 | MIT (`MonoMod.txt`) | https://github.com/MonoMod/MonoMod |

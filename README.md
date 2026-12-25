@@ -1,6 +1,6 @@
 # BepInEx-IL2CPP for Wobbly Life (PC Game Pass)
 
-The BepInEx 6 loader that CWAN installs into the PC Game Pass (IL2CPP) edition of Wobbly Life: BepInEx 6.0.0-be.794 (commit 54792c7) with the four Il2CppInterop DLLs replaced by Wobbly-CWAN's fork (https://github.com/Wobbly-CWAN/Il2CppInterop, commit 9c80150), plus a BepInEx.cfg with the console window off (clicking it can freeze the game).
+The BepInEx 6 loader that CWAN installs into the PC Game Pass (IL2CPP) edition of Wobbly Life: BepInEx 6.0.0-be.794 (commit 54792c7) with the four Il2CppInterop DLLs replaced by Wobbly-CWAN's fork (https://github.com/Wobbly-CWAN/Il2CppInterop, commit 7e9918d), plus a BepInEx.cfg with the console window off (clicking it can freeze the game).
 
 Install it through CWAN (catalog id `BepInEx-IL2CPP`); mods for Game Pass depend on it.
 
